@@ -6,6 +6,6 @@
          * [[モデルの上書き]]
          * [[マテリアル作成]]
   * English
-    * Studio MDO
+    * Studio MOD
       * [[file organization]]
       * [[.unity3d(en)]]
