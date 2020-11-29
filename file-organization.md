@@ -45,7 +45,7 @@ Make sure the GUID and NAME do not overlap with other mods
 Stores model data for items
 It doesn't matter where it is below abdata  
 （I put it in the same place as the .csv file）  
-Details will be explained on　[another page](https://github.com/Cz-999/Cz_MOD/wiki/.unity3d)
+Details will be explained on [another page](https://github.com/Cz-999/Cz_MOD/wiki/.unity3d)
 
 
 
@@ -54,11 +54,9 @@ Details will be explained on　[another page](https://github.com/Cz-999/Cz_MOD/w
 
 Read each csv files under info  
 
-各csvを用いて、スタジオでアイテムグループの名称や  
-アイテムの名称、色変え可能かどうか等を判断します 
+ 
 
-Using each csv, Judge the name of the item group ,
-item name, whether the color can be changed, and etc. 
+Using each csv, Judge the name of the item group, item name, whether the color can be changed, and etc. 
 
 ![Studio_01](https://user-images.githubusercontent.com/75191616/100533586-6eed9f00-3249-11eb-87ed-cee9bed6e726.png)
 
