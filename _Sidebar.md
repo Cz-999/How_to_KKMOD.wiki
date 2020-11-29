@@ -4,6 +4,7 @@
       * [[ファイル構成]]
       * [[.unity3dの準備]]
          * [[モデルの上書き]]
+         * [[マテリアル作成]]
   * English
     * Studio MDO
       * [[file organization]]
