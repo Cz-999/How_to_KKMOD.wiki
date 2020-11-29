@@ -4,8 +4,12 @@ I'm Japanese and I'm not good at English
 I am translating using machine translation  
 Please let us know if there are any typographical errors or grammatical errors.***  
 
- ○About required files
-Please note that the required files are different for studio and character makeup.
+# Cz style MOD making tips
+
+## MOD for studio
+### File Configuration
+#### For the required files
+Different files are needed for studio and character makeup
 	
 __________＿＿＿fot Studio＿＿＿＿＿＿＿＿＿＿＿_______________
 
