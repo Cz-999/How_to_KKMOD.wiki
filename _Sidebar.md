@@ -3,7 +3,7 @@
     * スタジオ用MDO
       * [[ファイル構成]]
       * [[.unity3d(jp)]]
-        > * [[モデルの上書き]]
+         * [[モデルの上書き]]
   * English
     * Studio MDO
       * [[file organization]]
