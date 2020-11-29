@@ -1,3 +1,9 @@
+
+***at first  
+I'm Japanese and I'm not good at English  
+I am translating using machine translation  
+Please let us know if there are any typographical errors or grammatical errors.***  
+
  ○About required files
 Please note that the required files are different for studio and character makeup.
 	
@@ -68,7 +74,7 @@ However, when editing with Notepad, please use `,` as the division of each cell.
 ![Studio_03](https://user-images.githubusercontent.com/75191616/100534815-4f10a800-3256-11eb-8bae-603ea9801d78.png)
 
 ## ItemGroup_`NAME`.csv  
-For ** NAME **, enter the name of the folder that contains this file 
+For **NAME**, enter the name of the folder that contains this file 
  
 
 
