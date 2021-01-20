@@ -5,11 +5,11 @@ ____________________________________________________________
 			│
 			└(info以下任意の場所にフォルダ"XXX"）	
 				│					
-				├　Voice_01_XXX_YYY.csv			
+				├　Voice_"YYY"_00_00.csv			
 				│					
-				├　VoiceCategory_01_XXX.csv		
+				├　VoiceCategory_"XXX"_"YYY".csv		
 				│					
-				└　VoiceGroup_"NAME".csv					
+				└　VoiceGroup_"XXX".csv					
 ____________________________________________________________
 	
 
