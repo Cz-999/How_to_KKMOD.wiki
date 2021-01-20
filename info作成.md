@@ -1,22 +1,15 @@
 	
 ____________________________________________________________
 
-
-　　　　　　　　abdata
-		　│
-	　	  ├(abdata以下任意の場所に）.unity3d			　
-		　│
-		　└ studio
-		　　　│
-		      └ info 
-			  │
-			  └(info以下任意の場所にフォルダ"NAME"）	
+		      info 
+			│
+			└(info以下任意の場所にフォルダ"XXX"）	
 				│					
-				├ItemCategory_01_XXX.csv			
+				├　Voice_01_XXX_YYY.csv			
 				│					
-				├ItemGroup_"NAME".csv			
+				├　VoiceCategory_01_XXX.csv		
 				│					
-				└ItemList_01_XXX_YYY.csv		
+				└　VoiceGroup_"NAME".csv					
 ____________________________________________________________
 	
 
