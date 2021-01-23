@@ -43,14 +43,15 @@ MODの内部的な名前を決めます
 音声データを格納しています
 abdata以下ならどこにおいてもかまいません  
 （筆者はinfoフォルダに置いています）  
-作り方はこちら  
+作成する際、Unityの導入が必須です  
+作り方は[こちら](https://github.com/Cz-999/How_to_KKMOD/wiki/%E9%9F%B3%E5%A3%B0%E5%85%A5%E3%82%8Aunity3d%E4%BD%9C%E6%88%90)
 
 
 ## info 各csv
 	
 info以下で各csvを読み込みます  
 各csvを用いて、スタジオでボイスグループの名称を決めます   
-各csvファイルの編集等は少し複雑になるのでこちらで解説します  
+各csvファイルの編集等は少し複雑になるので[こちら](https://github.com/Cz-999/How_to_KKMOD/wiki/info%E4%BD%9C%E6%88%90)で解説します  
 
 
 
