@@ -1,4 +1,7 @@
 
+サンプルmodを作成しました  
+こちらからDLしてください  
+[[Cz]Voice_example](https://github.com/Cz-999/How_to_KKMOD/releases/tag/example_mod)  
 ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿
 
 	.zipmod
