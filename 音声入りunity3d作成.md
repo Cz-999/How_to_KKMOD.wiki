@@ -6,7 +6,7 @@ https://unity3d.com/jp/unity/qa/lts-releases
 
 ## Build_unity3d_project
 デフォルトのプロジェクトに以下のアセットとサンプル音声を追加したファイルを作成しました  
-ここからDLしてください
+[ここ](https://github.com/Cz-999/How_to_KKMOD/releases)からDLしてください
 
 
 
