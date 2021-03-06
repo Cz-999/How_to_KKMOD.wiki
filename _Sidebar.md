@@ -1,5 +1,4 @@
 * [[HOME]]
-  * # 日本語
   *  [[更新履歴]]
     * ## スタジオ用MOD
       * [[ファイル構成]]
@@ -26,8 +25,3 @@
       * [[音声入りunity3d作成]]
       * [[info作成]]
     * ## [[参考サイト様一覧]]
-
-  * # English
-    * ## Studio MOD
-      * [[file organization]]
-      * [[.unity3d(en)]]
