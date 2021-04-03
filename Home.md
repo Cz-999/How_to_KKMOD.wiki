@@ -18,3 +18,6 @@ https://github.com/Cz-999/How_to_KKMOD/releases/tag/example_mod
 
 ## スタジオ用ボイス追加 作成用 Unity Project
 https://github.com/Cz-999/How_to_KKMOD/releases/tag/Build_unity3d_project
+
+## ポーズ追従アクセサリMOD
+https://github.com/Cz-999/How_to_KKMOD/releases/tag/Acc_clothes
